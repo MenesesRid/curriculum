@@ -1,0 +1,34 @@
+*{
+    margin: 1%;
+}
+
+h1{
+    text-align: center;
+}
+.tablas{
+    text-align: center;
+}
+
+/* Combinacion de selector de id y selector descendiente*/
+#descripcion-profesional p{
+    font-size: 20px;
+    color: cadetblue;
+}
+
+ul > li{
+    color: purple
+}
+div{
+    margin: 6px;
+    padding: 3%;
+    text-align: center;
+}
+
+q{
+   color: blueviolet;
+}
+
+blockquote{
+    padding: 20px;
+    text-align: center;
+}
